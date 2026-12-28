@@ -80,7 +80,6 @@ Documentación pública y demostraciones en preparación.
 - Automatización de procesos.
 - Desarrollo backend.
 - Infraestructura TI.
-- Ciberseguridad.
 
 ---
 

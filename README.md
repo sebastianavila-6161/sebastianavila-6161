@@ -40,7 +40,6 @@ Actualmente me desempeño en WallPartners, combinando soporte informático y des
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
 
 ## Experiencia profesional
 
@@ -62,7 +61,6 @@ Julio 2026 - Actualidad
 |---|---|---|
 | Print Spooler Manager | Automatización y recuperación del servicio de impresión. | C#, .NET, Windows Forms |
 | Network Recovery Tool | Diagnóstico y recuperación de conectividad. | Windows, Redes |
-| MesaAyudaApp | Aplicación de gestión de incidencias y tickets. | Java, POO |
 
 Documentación pública y demostraciones en preparación.
 

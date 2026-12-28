@@ -60,7 +60,7 @@ July 2026 - Present
 
 | Project | Description | Technologies |
 |---|---|---|
-| Print Spooler Manager | Windows printing service automation and recovery. | C#, .NET, Windows Forms |
+| [Print Spooler Manager](https://github.com/sebastianavila-6161/print-spooler-manager) | Windows print recovery application, internally deployed as version 3.2. | C#, .NET 10, Windows Services, Named Pipes |
 | Network Recovery Tool | Network diagnostics and connectivity recovery. | Windows, Networking |
 
 Public documentation and demonstrations are currently in preparation.

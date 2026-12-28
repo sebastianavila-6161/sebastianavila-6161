@@ -81,8 +81,7 @@ Public documentation and demonstrations are currently in preparation.
 - Process Automation.
 - Backend Development.
 - IT Infrastructure.
-- Cybersecurity.
-
+  
 ---
 
 <div align="center">

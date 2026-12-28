@@ -60,7 +60,7 @@ Julio 2026 - Actualidad
 | Proyecto | Descripción | Tecnologías |
 |---|---|---|
 | [Print Spooler Manager](https://github.com/sebastianavila-6161/print-spooler-manager) | Aplicación de recuperación del sistema de impresión, desplegada internamente en su versión 3.2. | C#, .NET 10, Windows Services, Named Pipes |
-| Network Recovery Tool | Diagnóstico y recuperación de conectividad. | Windows, Redes |
+| [Network Recovery Tool](https://github.com/sebastianavila-6161/network-recovery-tool) | Diagnóstico y recuperación de conectividad. | Windows, Redes |
 
 Documentación pública y demostraciones en preparación.
 
